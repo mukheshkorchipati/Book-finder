@@ -1,0 +1,14 @@
+Book Finder
+
+Features
+- Search books by title
+- Displays title, author, and cover
+- Uses OpenLibrary API
+- Responsive and minimal UI
+Tools Used
+React, Fetch API, StackBlitz
+
+Built by
+
+Mukhesh Korchipati (Candidate ID: mukheshkorchipati@gmail.com)
+github.com/mukheshkorchipati
